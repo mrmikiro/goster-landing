@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>gōster · Enlaces</title>
+<meta name="description" content="gōster, tu ghostwriter radiológico. Interpreta. gōster escribe.">
+<meta name="theme-color" content="#131c18">
+<meta property="og:title" content="gōster · Enlaces">
+<meta property="og:description" content="Interpreta. gōster escribe.">
+<meta property="og:url" content="https://goster.ai/enlaces">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="/assets/goster-chibi-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#131c18;--surface:#19241f;--surface-2:#1e2c23;--ink:#edf1e6;--muted:#abb7ac;--dim:#7d8b80;
+  --line:#304035;--accent:#b5d6a7;--violet:#b69afc;
+  --grid:rgb(206 225 208 / .055);
+  --body:'Space Grotesk',system-ui,sans-serif;--brand:'Poppins',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--paper)}
+body{
+  margin:0;min-height:100svh;color:var(--ink);font-family:var(--body);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background:
+    radial-gradient(60vmax 45vmax at 50% -8%, rgb(182 154 252 / .16), transparent 62%),
+    radial-gradient(50vmax 40vmax at 50% 112%, rgb(181 214 167 / .10), transparent 65%),
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+    var(--paper);
+  background-size:auto,auto,52px 52px,52px 52px,auto;
+  background-position:center,center,center top,center top,center;
+}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+::selection{background:#3d3354;color:#fff}
+.page{
+  position:relative;width:min(480px,100%);margin:0 auto;
+  padding:calc(44px + env(safe-area-inset-top)) 22px calc(34px + env(safe-area-inset-bottom));
+  display:flex;flex-direction:column;min-height:100svh;
+}
+
+/* Logo */
+.hero{position:relative;text-align:center;padding-top:6px}
+.orbit{
+  position:absolute;left:50%;top:-6px;width:330px;height:330px;margin-left:-165px;
+  border:1px solid rgb(206 225 208 / .10);border-radius:50%;
+  transform:rotateX(62deg) rotate(-18deg);pointer-events:none;
+}
+.orbit::after{
+  content:'';position:absolute;width:6px;height:6px;border-radius:50%;
+  background:var(--violet);top:22%;left:4%;box-shadow:0 0 0 7px rgb(182 154 252 / .12);
+}
+.logo{position:relative;display:inline-block;width:178px}
+.ghost{
+  display:block;width:104px;height:auto;margin:0 auto;filter:invert(1) drop-shadow(0 18px 22px rgb(0 0 0 / .45));
+  animation:float 6s ease-in-out infinite;
+}
+.wordmark{
+  position:relative;display:inline-block;margin-top:6px;
+  font-family:var(--brand);font-weight:500;font-size:52px;line-height:1.1;letter-spacing:-.065em;color:#fff;
+}
+.wordmark sup{
+  position:absolute;top:.5em;left:calc(100% + .12em);
+  font-size:.22em;font-weight:600;letter-spacing:0;line-height:1;
+}
+.eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:9px;margin:14px 0 0;
+  font-size:9.5px;font-weight:600;letter-spacing:.2em;color:var(--muted);
+}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgb(181 214 167 / .12);animation:pulse 2.6s ease-in-out infinite}
+.slogan{margin:22px 0 0;font-size:25px;font-weight:500;letter-spacing:-.05em;line-height:1.2}
+.slogan .brand{font-family:var(--brand);letter-spacing:-.045em;color:var(--accent)}
+.slogan .brand-wrap{color:var(--accent)}
+
+/* Links */
+.links{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:12px}
+.link{
+  position:relative;display:grid;grid-template-columns:44px 1fr 22px;align-items:center;gap:15px;
+  padding:16px 18px 16px 16px;border-radius:14px;
+  background:linear-gradient(180deg, rgb(255 255 255 / .035), rgb(255 255 255 / .012)), var(--surface);
+  border:1px solid var(--line);
+  box-shadow:0 18px 34px -26px rgb(0 0 0 / .8);
+  transition:transform .25s cubic-bezier(.2,.7,.2,1),border-color .25s,background .25s;
+  touch-action:manipulation;
+}
+.link:hover{transform:translateY(-3px);border-color:#4a5f50}
+.link:active{transform:scale(.985)}
+.link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:rgb(255 255 255 / .04);border:1px solid rgb(255 255 255 / .08);color:var(--c,var(--accent));
+}
+.icon svg{width:21px;height:21px}
+.text{min-width:0}
+.num{display:block;font-size:9px;font-weight:600;letter-spacing:.16em;color:var(--dim);margin-bottom:3px}
+.title{display:block;font-size:16.5px;font-weight:500;letter-spacing:-.025em;line-height:1.3}
+.sub{display:block;margin-top:3px;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.title .brand,.sub .brand{font-family:var(--brand);letter-spacing:-.04em}
+.arrow{color:var(--dim);transition:transform .25s,color .25s}
+.arrow svg{width:18px;height:18px;display:block}
+.link:hover .arrow{transform:translate(3px,-2px);color:var(--ink)}
+
+/* Resident card: featured */
+.link.resident{
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgb(182 154 252 / .22), transparent 55%),
+    linear-gradient(180deg, rgb(255 255 255 / .04), rgb(255 255 255 / .01)), #1c1d26;
+  border-color:rgb(182 154 252 / .38);
+}
+.link.resident:hover{border-color:rgb(182 154 252 / .7)}
+.link.resident .icon{background:rgb(182 154 252 / .12);border-color:rgb(182 154 252 / .28);color:var(--violet)}
+.badge{
+  display:inline-block;margin-left:7px;padding:3px 7px 2px;border-radius:999px;vertical-align:2px;
+  font-size:8.5px;font-weight:600;letter-spacing:.12em;color:#1b1630;background:var(--violet);
+}
+.link.resident .num{color:#9f8fc9}
+.mail{color:var(--ink);white-space:nowrap}
+
+/* Footer */
+footer{margin-top:auto;padding-top:44px;text-align:center}
+.foot-ghost{width:22px;height:auto;margin:0 auto 10px;opacity:.55;filter:invert(1)}
+.foot{font-size:10px;letter-spacing:.14em;color:var(--dim)}
+.foot a:hover{color:var(--ink)}
+
+/* Motion */
+.reveal{opacity:0;transform:translateY(18px);filter:blur(6px);animation:reveal .9s cubic-bezier(.2,.65,.2,1) forwards;animation-delay:var(--d,0ms)}
+@keyframes reveal{to{opacity:1;transform:none;filter:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgb(181 214 167 / .12)}50%{box-shadow:0 0 0 7px rgb(181 214 167 / .04)}}
+@media (prefers-reduced-motion:reduce){
+  .reveal{animation:none;opacity:1;transform:none;filter:none}
+  .ghost,.dot{animation:none}
+  .link,.arrow{transition:none}
+}
+@media (max-width:360px){
+  .page{padding-left:16px;padding-right:16px}
+  .wordmark{font-size:46px}
+  .slogan{font-size:22px}
+  .link{gap:12px;padding:14px 14px 14px 13px;grid-template-columns:40px 1fr 18px}
+  .icon{width:40px;height:40px}
+  .title{font-size:15.5px}
+}
+@media (min-width:700px){
+  .page{padding-top:72px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div class="orbit" aria-hidden="true"></div>
+    <a class="logo reveal" href="https://goster.ai/" aria-label="gōster, ir a goster.ai">
+      <img class="ghost" src="/assets/goster-ghost-original.png" width="706" height="617" alt="" fetchpriority="high">
+      <span class="wordmark" aria-hidden="true">gōster<sup>™</sup></span>
+    </a>
+    <p class="eyebrow reveal" style="--d:120ms"><span class="dot" aria-hidden="true"></span>TU GHOSTWRITER RADIOLÓGICO</p>
+    <h1 class="slogan reveal" style="--d:200ms">Interpreta. <span class="brand-wrap"><span class="brand">gōster</span> escribe.</span></h1>
+  </header>
+
+  <ul class="links">
+    <li class="reveal" style="--d:300ms">
+      <a class="link" href="https://goster.ai/">
+        <span class="icon" style="--c:#b5d6a7" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5s1.2-6.2 3.6-8.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <span class="text"><span class="num">01</span><span class="title">Conoce <span class="brand">gōster</span></span><span class="sub">Todo sobre tu ghostwriter radiológico.</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+    <li class="reveal" style="--d:380ms">
+      <a class="link" href="https://app.goster.ai/?lang=es">
+        <span class="icon" style="--c:#8fc6ff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="12" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5m-3 0h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <span class="text"><span class="num">02</span><span class="title">Abre la app</span><span class="sub">Dicta tu próximo informe. Pruébala 15 días gratis.</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+    <li class="reveal" style="--d:460ms">
+      <a class="link" href="https://goster.ai/guia.html">
+        <span class="icon" style="--c:#f3b27a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5c2.6-1.3 5.3-1.3 8 .6 2.7-1.9 5.4-1.9 8-.6v13c-2.6-1.3-5.3-1.3-8 .6-2.7-1.9-5.4-1.9-8-.6v-13Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.1v13" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="text"><span class="num">03</span><span class="title">Guía del usuario</span><span class="sub">Plantillas, diccionario y dictado, paso a paso.</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+    <li class="reveal" style="--d:540ms">
+      <a class="link resident" href="mailto:hello@goster.ai?subject=Solicitud%20de%20acceso%20para%20residente&amp;body=Hola%2C%0A%0ACre%C3%A9%20mi%20cuenta%20de%20g%C5%8Dster%20con%20el%20correo%3A%20%0A%0AAdjunto%20un%20documento%20que%20acredita%20que%20soy%20residente.">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 11v4.3c1.6 1.5 3.5 2.2 5.5 2.2s3.9-.7 5.5-2.2V11M21.5 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="text"><span class="num">04 · PROGRAMA ACADÉMICO</span><span class="title">¿Eres residente?<span class="badge">GRATIS</span></span><span class="sub">Crea tu cuenta y envía tu comprobante a <span class="mail">hello@goster.ai</span> para obtener <span class="brand">gōster</span> gratis.</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+  </ul>
+
+  <footer class="reveal" style="--d:700ms">
+    <img class="foot-ghost" src="/assets/goster-ghost-original.png" width="706" height="617" alt="">
+    <p class="foot"><a href="https://goster.ai/">GOSTER.AI</a></p>
+  </footer>
+</main>
+</body>
+</html>
