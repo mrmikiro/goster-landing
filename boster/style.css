@@ -82,3 +82,32 @@ button,a {-webkit-tap-highlight-color:transparent}
 @media(max-width:660px){.frame{width:calc(100% - 32px)}.topbar-inner{height:62px;gap:6px}.mark svg{width:104px;height:27px}.button.small{font-size:10px;gap:5px;padding:8px;min-height:34px}.back{font-size:12px;gap:0}.hero{grid-template-columns:1fr;gap:20px;padding-block:32px 55px}.hero h1{font-size:clamp(42px,10vw,62px)}.intro{margin-top:14px}.eyebrow{font-size:10px;margin-bottom:12px}.actions{margin-top:20px;gap:7px}.button{font-size:12px;min-height:42px;padding:11px 12px;gap:7px}.hero-caption{margin-top:15px;font-size:11px}.hero-world{padding:6px;border-radius:18px;margin-top:2px;margin-bottom:20px}.world-map{border-radius:12px}.world-tag{top:13px;right:13px;padding:5px 7px;font-size:7px}.hero-friends{bottom:-27px}.section{padding-block:28px 35px}.section-heading{grid-template-columns:1fr;gap:9px;margin-bottom:16px}.section-heading>p{font-size:13px}.step{padding:12px}.stage-art,.next-art{height:100px;margin:5px 0 10px}.stage-art img{max-height:74px}.step h3{font-size:18px}.step p{font-size:12px}.next-art{padding:7px;gap:5px}.next-art span{width:20px;height:20px}.lineages{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.lineage{padding:11px 12px 14px;border-radius:14px}.lineage h3{font-size:23px}.card-top{font-size:8px;letter-spacing:.07em;min-height:30px}.card-top span:nth-child(2){font-size:17px}.lineage-art{height:129px;margin:0 0 8px}.lineage-art img{max-height:110px;max-width:87%}.lineage-art::before{width:102px;height:102px}.lineage-art::after{width:116px;height:116px}.form{font-size:8px;line-height:1.3;letter-spacing:.035em}.lineage>p:not(.form){font-size:12px;min-height:0}.tag{font-size:9px;padding:4px 7px;line-height:1.3;margin-top:9px}.chat-layout,.screens{grid-template-columns:1fr}.features article{padding:12px}.features h3{font-size:16px}.features p,.msg{font-size:12px}.feature-icon{width:34px;height:34px;flex-basis:34px}.screens figure>a{aspect-ratio:auto}.closing{grid-template-columns:76px 1fr;gap:12px;padding:18px;margin-bottom:30px}.closing .button{grid-column:1/-1;justify-self:stretch}.closing h2{font-size:25px}.closing img{max-height:100px}.closing p:not(.eyebrow){font-size:12px}.footer{flex-wrap:wrap;justify-content:center;font-size:10px}.footer span{order:3;flex:0 0 100%}}
 @media(max-width:350px){.frame{width:calc(100% - 24px)}.lineage{padding:9px}.lineage h3{font-size:21px}.lineage-art{height:112px}.lineage-art img{max-height:97px}.mark svg{width:94px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.lineage{transition:none}.button:hover,.lineage:hover{transform:none}}
+
+/* Actual app album components, progressively enhanced over the original image.
+   Motion is disabled offscreen/hidden/reduced; the page never plays audio. */
+.album-portrait{position:relative;display:grid;place-items:center;aspect-ratio:1;width:min(100%,220px);flex:none;isolation:isolate}
+.album-portrait>.album-fallback{position:absolute;inset:0;margin:auto;max-height:90%;max-width:90%;object-fit:contain}
+.album-portrait>.album-mount{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;visibility:hidden}
+.album-portrait[data-enhanced=true]>.album-fallback{opacity:0}
+.album-portrait[data-enhanced=true]>.album-mount{visibility:visible}
+.album-portrait-inner{display:block;width:100%;height:100%;position:relative;--color-accent:94 181 176;--tg-paper:#101719;--tg-ink:#fff}
+.album-portrait-inner>.tg-album-common{width:100%;height:100%;display:block}
+.album-portrait-inner :is(.tg-creature,.tg-avatar-art){width:100%;height:100%;max-width:none}
+.album-portrait-inner[data-motion=off] *{animation:none!important;transition:none!important}
+.hero-friends>.album-portrait{width:32%;height:100%;aspect-ratio:auto;transform:translateY(-5%)}
+.hero-friends>.album-portrait:nth-child(2){transform:translateY(4%)}
+.hero-friends>.album-portrait:nth-child(3){transform:translateY(-8%)}
+.hero-friends .album-mount{inset:0;place-items:center}
+.hero-friends .album-portrait-inner{width:min(100%,200px);height:auto;aspect-ratio:1}
+.hero-friends .album-fallback{height:auto;width:auto;max-width:100%;max-height:100%;transform:none}
+.hero-friends .album-portrait-inner,.lineage-art .album-portrait-inner{filter:drop-shadow(0 8px 9px #06151880)}
+.stage-art>.album-portrait{width:142px;max-width:100%;height:124px}
+.stage-art .album-portrait-inner{height:auto;aspect-ratio:1}
+.lineage-art>.album-portrait{width:220px;height:200px;z-index:1}
+.lineage-art .album-portrait-inner{height:auto;aspect-ratio:1}
+.chat-head>.album-portrait{width:46px;height:46px}
+.chat-head .album-portrait-inner{scale:1.2}
+.closing>.album-portrait{width:140px;max-width:100%;height:140px}
+@media(max-width:920px){.lineage-art>.album-portrait{width:190px;height:165px}}
+@media(max-width:660px){.stage-art>.album-portrait{width:110px;height:100px}.lineage-art>.album-portrait{width:148px;height:129px}.closing>.album-portrait{width:76px;height:90px}}
+@media(max-width:350px){.lineage-art>.album-portrait{width:125px;height:112px}}
