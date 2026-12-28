@@ -115,8 +115,5 @@ button,a {-webkit-tap-highlight-color:transparent}
 /* Brand typography and distinct lineage hues. */
 :root{--lineage-abisal:#ff3f50;--lineage-egida:#d8a28a;--brand-font:"Poppins",system-ui,sans-serif}
 .brand-goster{font-family:var(--brand-font);font-weight:400;letter-spacing:-.045em}
-.next-art span{background:radial-gradient(circle at 35% 27%,color-mix(in srgb,var(--s),white 48%) 0%,var(--s) 35%,color-mix(in srgb,var(--s),#111a1e 35%) 68%,color-mix(in srgb,var(--s),#111a1e 60%) 100%)}
-.next-art [data-lineage=abisal]{background:radial-gradient(circle at 38% 30%,#ff9aa0 0%,#ff3f50 35%,#dc1730 63%,#8b0b20 100%);border-color:var(--lineage-abisal)}
-.next-art [data-lineage=nacarado]{background:radial-gradient(circle at 35% 27%,#ffe0ce 0%,#e5b7a3 35%,#c28670 64%,#8b584b 100%);border-color:var(--lineage-egida)}
 
 @font-face{font-family:"Poppins";src:url("/assets/boster/Poppins-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
