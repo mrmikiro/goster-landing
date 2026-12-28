@@ -72,24 +72,38 @@
   <p class="fine">Los linajes cambian su personalidad y apariencia, no sustituyen el criterio clínico ni limitan las modalidades que puedes consultar.</p>
  </section>
  <section class="section chat" id="chat">
-  <div class="section-heading"><div><p class="eyebrow">03 / TU COMPAÑERO RADIOLÓGICO</p><h2>Una segunda perspectiva.</h2></div><p>La parte más importante de bōster no es su apariencia. Es la conversación: un espacio para preguntar, pensar y aprender.</p></div>
+  <div class="section-heading"><div><p class="eyebrow">03 / TU COMPAÑERO RADIOLÓGICO</p><h2>Una segunda perspectiva.</h2></div><p>bōster tiene el informe abierto en contexto. Sin copiar ni pegar, puedes conversar sobre tus hallazgos, explorar diferenciales y consultar bibliografía.</p></div>
   <div class="chat-layout">
    <div class="features">
-    <article><span class="feature-icon">01</span><div><h3>Discute hallazgos y diferenciales</h3><p>Explora posibilidades, revisa la terminología y contrasta tu razonamiento.</p></div></article>
-    <article><span class="feature-icon">02</span><div><h3>Encuentra la palabra exacta</h3><p>Pide propuestas de descripción o conclusión y revisa el texto antes de incorporarlo a tu informe.</p></div></article>
-    <article><span class="feature-icon">03</span><div><h3>Aprende mientras trabajas</h3><p>Pregunta por anatomía, conceptos y clasificaciones radiológicas. Conversa por escrito o por voz.</p></div></article>
+    <article><span class="feature-icon">01</span><div><h3>Discute hallazgos y diferenciales</h3><p>Contrasta posibilidades y descubre qué hallazgos ayudan a distinguirlas.</p></div></article>
+    <article><span class="feature-icon">02</span><div><h3>Encuentra la palabra exacta</h3><p>Pide una descripción más precisa o una propuesta de conclusión a partir de los hallazgos de tu informe.</p></div></article>
+    <article><span class="feature-icon">03</span><div><h3>Aprende mientras trabajas</h3><p>Pregunta por anatomía, clasificaciones o bibliografía médica con referencias consultables. Conversa por escrito o por voz.</p></div></article>
     <article><span class="feature-icon">04</span><div><h3>Tú decides</h3><p>Las respuestas son sugerencias. Tú interpretas las imágenes, verificas la información y conservas la última palabra.</p></div></article>
    </div>
-   <div class="conversation" aria-label="Ejemplo ilustrativo de chat">
+   <div class="conversation" aria-label="Tres ejemplos ilustrativos de chat">
     <header class="chat-head"><span class="album-portrait" data-album-portrait data-stage="3" data-lineage="" data-label=""><img class="album-fallback" src="/assets/boster/goster.webp" alt="" loading="lazy"><span class="album-mount" aria-hidden="true"></span></span><div><b>bōster</b><small>Compañero radiológico</small></div><span class="demo">EJEMPLO</span></header>
-    <div class="chat-body">
-     <div class="msg user">¿Me ayudas a organizar esta descripción y evitar repeticiones?</div>
-     <div class="msg assistant">Claro. Podemos separar el hallazgo principal de los asociados y ordenar la impresión por relevancia. Si me compartes lo que dictaste, te propongo una versión para que la revises.</div>
-     <div class="msg user">¿Y si tengo una duda sobre una clasificación?</div>
-     <div class="msg assistant">La revisamos juntos. Te ayudo a entender sus criterios y a identificar qué datos necesitas para aplicarla.</div>
+    <div class="chat-context"><span class="chat-context-label"><i aria-hidden="true"></i> INFORME EN CONTEXTO · EJEMPLO FICTICIO</span><strong>RM de rodilla</strong><p>Exostosis pediculada en metáfisis distal femoral, continuidad corticomedular y capuchón cartilaginoso de 4 mm.</p></div>
+    <div class="chat-examples" role="group" aria-label="Elige una conversación">
+     <input class="chat-choice" type="radio" name="chat-example" id="chat-descripcion" checked><label for="chat-descripcion">Descripción</label>
+     <input class="chat-choice" type="radio" name="chat-example" id="chat-diferenciales"><label for="chat-diferenciales">Diferenciales</label>
+     <input class="chat-choice" type="radio" name="chat-example" id="chat-bibliografia"><label for="chat-bibliografia">Bibliografía</label>
+     <div class="chat-body chat-example chat-description">
+      <div class="msg user">¿Cómo describirías mejor el osteocondroma de este informe?</div>
+      <div class="msg assistant">Con los hallazgos que ya dictaste, lo redactaría así:<p class="chat-proposal">Exostosis ósea pediculada originada en la metáfisis distal del fémur, con continuidad cortical y medular respecto al hueso de origen y capuchón cartilaginoso de 4 mm de espesor.</p></div>
+     </div>
+     <div class="chat-body chat-example chat-differentials">
+      <div class="msg user">¿Qué diferenciales considerarías si no fuera tan clara la continuidad medular?</div>
+      <div class="msg assistant">Consideraría un <strong>condroma perióstico</strong>, que suele excavar la cortical, y un <strong>osteosarcoma parostal</strong>, que puede presentarse como una masa superficial mineralizada de base amplia. En este caso, la continuidad corticomedular descrita favorece un osteocondroma.</div>
+     </div>
+     <div class="chat-body chat-example chat-literature">
+      <div class="msg user">¿Me pasas bibliografía sobre el capuchón cartilaginoso y su evaluación en RM?</div>
+      <div class="msg assistant">Te recomiendo estas dos referencias:
+       <a class="chat-reference" href="https://pubmed.ncbi.nlm.nih.gov/20392983/" target="_blank" rel="noopener noreferrer"><strong>Bernard et al. · Radiology, 2010</strong><span>Medición del capuchón cartilaginoso en TC y RM.</span><small>PubMed ↗</small></a>
+       <a class="chat-reference" href="https://pubmed.ncbi.nlm.nih.gov/10992031/" target="_blank" rel="noopener noreferrer"><strong>Murphey et al. · RadioGraphics, 2000</strong><span>Hallazgos por imagen, variantes y complicaciones.</span><small>PubMed ↗</small></a>
+      </div>
+     </div>
     </div>
-    <div class="chat-compose" aria-hidden="true"><span>Escribe o dicta tu pregunta...</span><b>↑</b></div>
-    <p class="fine">Conversación ilustrativa, no respuesta clínica real.</p>
+    <p class="fine">Conversaciones ilustrativas, con datos ficticios y referencias reales. Tú verificas las sugerencias.</p>
    </div>
   </div>
  </section>
