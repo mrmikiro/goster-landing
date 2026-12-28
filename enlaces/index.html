@@ -105,6 +105,14 @@ a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .arrow svg{width:18px;height:18px;display:block}
 .link:hover .arrow{transform:translate(3px,-2px);color:var(--ink)}
 
+.link.boster-link{
+  background:radial-gradient(115% 140% at 100% 0%,rgb(94 181 176 / .18),transparent 58%),#192725;
+  border-color:rgb(94 181 176 / .50);
+}
+.link.boster-link:hover{border-color:#83d5c8}
+.boster-link .num{color:#94c8c1}
+.boster-icon{background:#102320;border-color:#5eb5b04c}
+.boster-icon img{width:34px;height:34px;object-fit:contain}
 /* Resident card: featured */
 .link.resident{
   background:
@@ -177,17 +185,24 @@ footer{margin-top:auto;padding-top:44px;text-align:center}
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
-    <li class="reveal" style="--d:460ms">
+    <li class="reveal" style="--d:440ms">
+      <a class="link boster-link" href="/boster/">
+        <span class="icon boster-icon" aria-hidden="true"><img src="/assets/boster/goster.webp" alt="" width="44" height="44"></span>
+        <span class="text"><span class="num">03 · NUEVO UNIVERSO</span><span class="title">Conoce a <span class="brand">bōster</span></span><span class="sub">Tu compañero radiológico que evoluciona contigo.</span></span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </li>
+    <li class="reveal" style="--d:520ms">
       <a class="link" href="https://goster.ai/guia.html">
         <span class="icon" style="--c:#f3b27a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5c2.6-1.3 5.3-1.3 8 .6 2.7-1.9 5.4-1.9 8-.6v13c-2.6-1.3-5.3-1.3-8 .6-2.7-1.9-5.4-1.9-8-.6v-13Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.1v13" stroke="currentColor" stroke-width="1.6"/></svg></span>
-        <span class="text"><span class="num">03</span><span class="title">Guía del usuario</span><span class="sub">Plantillas, diccionario y dictado, paso a paso.</span></span>
+        <span class="text"><span class="num">04</span><span class="title">Guía del usuario</span><span class="sub">Plantillas, diccionario y dictado, paso a paso.</span></span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
     <li class="reveal" style="--d:540ms">
       <a class="link resident" href="mailto:hello@goster.ai?subject=Solicitud%20de%20acceso%20para%20residente&amp;body=Hola%2C%0A%0ACre%C3%A9%20mi%20cuenta%20de%20g%C5%8Dster%20con%20el%20correo%3A%20%0A%0AAdjunto%20un%20documento%20que%20acredita%20que%20soy%20residente.">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 11v4.3c1.6 1.5 3.5 2.2 5.5 2.2s3.9-.7 5.5-2.2V11M21.5 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="text"><span class="num">04 · PROGRAMA ACADÉMICO</span><span class="title">¿Eres residente?<span class="badge">GRATIS</span></span><span class="sub">Crea tu cuenta y envía tu comprobante a <span class="mail">hello@goster.ai</span> para obtener <span class="brand">gōster</span> gratis.</span></span>
+        <span class="text"><span class="num">05 · PROGRAMA ACADÉMICO</span><span class="title">¿Eres residente?<span class="badge">GRATIS</span></span><span class="sub">Crea tu cuenta y envía tu comprobante a <span class="mail">hello@goster.ai</span> para obtener <span class="brand">gōster</span> gratis.</span></span>
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </li>
@@ -200,3 +215,4 @@ footer{margin-top:auto;padding-top:44px;text-align:center}
 </main>
 </body>
 </html>
+
