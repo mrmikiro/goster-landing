@@ -129,7 +129,7 @@ button,a {-webkit-tap-highlight-color:transparent}
 .chat-choice:checked+label{background:#254b49;color:#ebfffa;border-color:var(--accent)}
 .chat-choice:focus-visible+label{outline:2px solid var(--accent);outline-offset:3px}
 .chat-examples .chat-example{grid-column:1/-1;display:none;padding-block:12px 4px}
-#chat-descripcion:checked~.chat-description,#chat-diferenciales:checked~.chat-differentials,#chat-bibliografia:checked~.chat-literature,#chat-edicion:checked~.chat-edit{display:flex}
+#chat-descripcion:checked~.chat-stage .chat-description,#chat-diferenciales:checked~.chat-stage .chat-differentials,#chat-bibliografia:checked~.chat-stage .chat-literature,#chat-edicion:checked~.chat-stage .chat-edit{display:flex}
 .chat-example .msg{max-width:94%}.chat-proposal{margin:8px 0 0;padding-left:10px;border-left:2px solid var(--accent);color:#f2fbf8}
 .chat-reference{display:block;padding:9px 10px;margin-top:8px;border:1px solid #385c5c;border-radius:8px;color:#eefaf6;background:#142324;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
 .chat-reference strong,.chat-reference span,.chat-reference small{display:block}.chat-reference span{color:#b2c4c3;font-size:11px;margin-top:3px}.chat-reference small{color:var(--accent);font-size:10px;margin-top:5px;letter-spacing:.04em}
@@ -141,3 +141,34 @@ button,a {-webkit-tap-highlight-color:transparent}
 .editor-command{font-size:12px;color:#e4f3ef;line-height:1.5;margin:8px 0 10px}
 .demo-report-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;line-height:1.35;color:#e5efec;overflow-wrap:anywhere}.demo-report-table caption{text-align:left;color:#a9b9b8;font-size:10px;margin-bottom:7px}.demo-report-table th,.demo-report-table td{border:1px solid #385052;padding:7px;text-align:left}.demo-report-table thead th{font-size:14pt;font-weight:700;background:#223c3b;color:#effaf6}.demo-report-table tbody th{font-weight:500;width:41%;color:#b9cecb}
 @media(max-width:500px){.chat-examples{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-report-table thead th{font-size:14pt}.chat-editor-preview{padding:9px}}
+
+/* Public demo of the actual TamagosterCompanion dark capsule. The controls are
+   intentionally illustrative; the four examples and PubMed links are real
+   navigation. Palette, geometry and spacing mirror the app's glass variant. */
+.conversation{border:0;padding:0;background:transparent;box-shadow:none;min-width:0}
+.conversation .chat-context{margin-top:0}
+.chat-stage{grid-column:1/-1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;padding-top:8px;--chat-glass:10 10 12;--chat-ink:255 255 255;--chat-muted:235 235 240;--chat-accent:94 181 176}
+.chat-floating-pet{display:grid;place-items:center;width:100%;height:120px;position:relative}
+.chat-floating-pet>.album-portrait{width:118px;height:118px;filter:drop-shadow(0 8px 15px #0006)}
+.chat-window{width:100%;min-width:0;min-height:355px;display:flex;flex-direction:column;position:relative;border-radius:22px;background:rgb(var(--chat-glass) / .85);border:1px solid rgb(var(--chat-ink) / .16);-webkit-backdrop-filter:blur(18px) saturate(1.15);backdrop-filter:blur(18px) saturate(1.15);box-shadow:0 10px 36px #0003;color:rgb(var(--chat-ink));overflow:hidden}
+.chat-toolbar{min-height:36px;display:flex;align-items:center;justify-content:space-between;padding:0 6px;flex-shrink:0}
+.chat-tool{display:grid;place-items:center;width:36px;height:36px;flex:none;color:rgb(var(--chat-muted) / .9)}
+.chat-close{font-size:24px;line-height:1}
+.chat-toolbar-demo{font-size:10px;letter-spacing:.09em;color:rgb(var(--chat-muted) / .62)}
+.chat-examples .chat-window .chat-example{flex:1;gap:12px;padding:0 4px 8px;min-width:0}
+.chat-window .chat-example .msg{max-width:92%;padding:10px 12px;font-size:14px;line-height:1.45;color:rgb(var(--chat-ink));overflow-wrap:anywhere}
+.chat-window .msg.user{background:rgb(var(--chat-accent) / .10);border:1px solid rgb(var(--chat-accent) / .20);border-radius:16px 16px 3px 16px}
+.chat-window .msg.assistant{background:transparent;border:0;border-radius:16px 16px 16px 3px;align-self:flex-start}
+.chat-window .chat-proposal{border-left:2px solid rgb(var(--chat-accent) / .65);color:inherit;padding-left:10px;margin-top:8px}
+.chat-integrate{display:block;margin:8px 0 0;text-align:right;color:rgb(var(--chat-ink));font-size:11px;text-decoration:underline;text-decoration-color:rgb(var(--chat-accent));text-underline-offset:3px}
+.chat-window .chat-reference{background:rgb(var(--chat-accent) / .05);border:1px solid rgb(var(--chat-accent) / .30);border-radius:14px;padding:10px 12px;color:inherit}
+.chat-window .chat-reference span{color:rgb(var(--chat-muted) / .82);font-size:12px}.chat-window .chat-reference small{font-size:11px;text-decoration:underline;text-underline-offset:3px;color:rgb(var(--chat-ink));text-decoration-color:rgb(var(--chat-accent))}
+.chat-window .chat-editor-preview{margin:0 4px 4px;padding:10px 12px;background:rgb(var(--chat-accent) / .05);border:1px solid rgb(var(--chat-accent) / .3);border-radius:14px}
+.chat-real-composer{display:flex;flex-direction:column;gap:6px;padding:4px 6px 8px;flex-shrink:0}
+.chat-real-input{width:100%;border-radius:22px;padding:11px 14px;min-height:44px;font-size:12px;line-height:20px;background:rgb(var(--chat-accent) / .14);border:1.5px solid rgb(var(--chat-accent) / .46);color:rgb(var(--chat-muted))}
+.chat-real-send-row{display:flex;align-items:center;justify-content:space-between;min-height:40px;padding:4px}
+.chat-real-mic{display:grid;place-items:center;width:32px;height:32px;color:rgb(var(--chat-muted))}
+.chat-real-send{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgb(var(--chat-accent));color:#000;font-size:20px;opacity:.4}
+.conversation>.fine{margin-top:8px;text-align:center}
+@media(max-width:660px){.chat-floating-pet{height:106px}.chat-floating-pet>.album-portrait{width:106px;height:106px}.chat-window{min-height:340px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.chat-window{background:rgb(var(--chat-glass) / .98)}}
