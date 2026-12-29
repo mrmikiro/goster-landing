@@ -1,4 +1,4 @@
-// Public landing adapter for the exact album art from Goster app main 962b9aa.
+// Public landing adapter for the exact album art from Goster app main 797655d.
 import { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import TamagosterArt from './src/components/TamagosterArt'
