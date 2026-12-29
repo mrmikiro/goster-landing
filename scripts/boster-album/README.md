@@ -1,6 +1,6 @@
 # Animated album on the public bōster poster
 
-Source of truth: the app at `mrmikiro/goster@501ce071f9a5d6bbb74ba7a4475334fd6d90a192`.
+Source of truth: the app at `mrmikiro/goster@8e906914b34d6a53c6a60a08e8c35921625377d9`.
 The six stage-04 portraits reuse `TamagosterArt` (with eyes-only mode and the album's real sticker/SVG renderer), and the three common portraits reuse `TamagosterAvatarArt` with the same basic-body mapping as the album. The public adapter does not use any API, authentication, app state or clinical data.
 
 `album.tsx` is the small public-page adapter. The static page stays readable without JS, honors reduced motion and pauses ornaments when outside the viewport. The exact approved shared texture is copied from `frontend/src/assets/tamagoster-stickers.png` (Git blob `bfde82ed41268d5eea47b6b07f80ddd3de898dc3`). It is not a re-rendered asset.
